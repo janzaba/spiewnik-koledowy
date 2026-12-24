@@ -30,3 +30,9 @@ cd songidx && make && ./songidx ../cbtitle.sxd ../cbtitle.sbx && cd ..
 pdflatex spiewnik.tex
 ```
 Pliki pomocnicze LaTeX i indeksy są w `.gitignore`.
+
+## Układ stron
+Pakiet `songs` nie dzieli kolędy krótszej niż kolumna, a dłuższa zawsze zaczyna nową stronę. Kolejność w `koledy.tex` jest dobrana pod minimalną liczbę stron (11); po zmianach sprawdzić PDF pod kątem pustych kolumn. Odstępy zmniejszone przez `\versesep` i `\baselineadj` w `spiewnik.tex`.
+
+## Licencja
+CC BY-NC-SA 4.0 (`LICENSE`), z wyłączeniami opisanymi w `README.md`: teksty tradycyjne są w domenie publicznej, `songidx/` jest na GPL, lilijka to znak ZHR. Nie dodawać pełnych tekstów utworów chronionych prawem autorskim.
