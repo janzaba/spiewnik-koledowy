@@ -1,0 +1,38 @@
+# macOS / edytory
+.DS_Store
+*.swp
+*.bak
+.texpadtmp/
+
+# Pliki pomocnicze LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.idx
+*.ind
+*.ilg
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# indeksy pakietu songs (generowane)
+*.sxc
+*.sxd
+*.sbx
+
+# PDF-y wynikowe (poza głównym spiewnik.pdf)
+*.pdf
+!spiewnik.pdf
+
+# Build songidx
+songidx/songidx
+songidx/*.o
+songidx/.deps/
+
+# Robocze / niepotrzebne
+spiewnik_koledy.tex
+robocze.docx
+c-dur.abc
+files/lilijka-2.jpg
